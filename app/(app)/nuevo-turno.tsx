@@ -307,7 +307,7 @@ export default function GestionarHorarios() {
 
   const toggleSlot = async (slot: SlotInfo) => {
     if (slot.reservado) return;
-    setGuardando(slot.id);
+     
 
     const nuevoEstado = !slot.disponible;
     await supabase

@@ -15,10 +15,7 @@ const TestIds = AdModule?.TestIds;
 
 const adUnitId = (__DEV__ && TestIds)
     ? TestIds.BANNER
-    : Platform.select({
-        ios: 'ca-app-pub-3940256099942544/2934735716',
-        android: 'ca-app-pub-3940256099942544/6300978111',
-    }) || (TestIds?.BANNER || 'ca-app-pub-3940256099942544/6300978111');
+    : 'ca-app-pub-3469843725854658/5427881251';
 
 interface BannerAdProps {
     isPremium: boolean;
